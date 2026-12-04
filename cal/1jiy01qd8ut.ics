@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Saint Rafka Maronite Church//Newsletter//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1jiy01qd8ut@saintrafka-newsletter
+DTSTAMP:20261204T170644Z
+DTSTART:20261229T160000
+DTEND:20261229T170000
+SUMMARY:MYO Christmas Party
+DESCRIPTION:All youth ages 12-17 are invited to join the MYO on Tuesday\,
+  December 29th @ 4PM for their Christmas Party! The cost to attend is $1
+ 5/person and includes dinner. Please BYOD (bring your own drink). Please
+  RSVP to Linda Akouri or Rania Ayoub by December 23rd.
+END:VEVENT
+END:VCALENDAR
