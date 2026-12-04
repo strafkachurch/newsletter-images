@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Saint Rafka Maronite Church//Newsletter//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:yyhwebppe2@saintrafka-newsletter
+DTSTAMP:20261204T170639Z
+DTSTART:20261212T190000
+DTEND:20261212T200000
+SUMMARY:Home Bible Study: Studying God’s Word Together
+LOCATION:30690 Helmandale Rd.\, Franklin\, MI 48025
+DESCRIPTION:Looking to deepen your faith and grow closer to the Lord? Joi
+ n us as we gather for a warm and welcoming small-group home Bible study 
+ led by our pastor\, Abouna Rodrigue. Together\, we’ll explore Scripture\
+ , ask questions\, and encourage one another as we walk with Jesus. Wheth
+ er you’re new to the Bible or have been studying it for years\, you are 
+ warmly welcome!\nWhen: Saturday\, December 12\, 2026 at 7:00 p.m.\nHoste
+ d by: Ray & Alice Bodagh - 30690 Helmandale Rd.\, Franklin\, MI 48025\nS
+ pace is limited to 20 people\, so please RSVP using the link below by De
+ cember 11th.\nBiblical text will be provided\, but
+END:VEVENT
+END:VCALENDAR
