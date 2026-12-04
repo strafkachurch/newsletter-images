@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Saint Rafka Maronite Church//Newsletter//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1t8ekrpynh4@saintrafka-newsletter
+DTSTAMP:20261204T170640Z
+DTSTART:20261215T183000
+DTEND:20261215T193000
+SUMMARY:Christmas Novena & Liturgy Schedule
+DESCRIPTION:Our Christmas Novena prayer will begin on Tuesday\, December 
+ 15th at 6:30 PM. Please join us as we prepare ourselves spiritually for 
+ the birth of our Lord. We will pray the novena at 6:30 PM on the followi
+ ng days: Dec. 15\, 16\, 17\, 18\, 21\, 22\, & 23.\nOur 2026 Christmas Li
+ turgies will be celebrated as follows:\nThurs.\, Dec. 24\, 5:00 PM - Chi
+ ldren & Youth Liturgy (English)\nFri.\, Dec. 25\, 12:00 AM - Midnight Li
+ turgy (Arabic)\nFri.\, Dec. 25\, 11:30 AM - Christmas Day Liturgy (Engli
+ sh & Arabic)\nWe hope you and your families will join us as we prepare o
+ urselves spiritually for the birth of our Lord.
+END:VEVENT
+END:VCALENDAR
