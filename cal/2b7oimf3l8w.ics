@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Saint Rafka Maronite Church//Newsletter//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2b7oimf3l8w@saintrafka-newsletter
+DTSTAMP:20261204T170641Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Poinsettia Dedications
+DESCRIPTION:Honor a loved one this Christmas by donating a Poinsettia pla
+ nt to be placed in his or her name around the altar. These Poinsettias w
+ ill be used to decorate the Sanctuary for our Christmas Liturgies and na
+ mes will be published in our newsletter. Thank you for your generosity.\
+ n\nIn Honor Of\nSophia & Emma Chilson by Elias & Samira Boueri\nJocelyne
+  Horness by Joe & Antoinette Semaan\n\nIn Memory Of\nMr. Abe Aon by his 
+ family\nMr. & Mrs Alfred Issa by their daughter Souhaila Aon\nMr. & Mrs.
+  Abdallah Aon by their daughter-in-law Souhaila Aon\nMiss Emily Abid by 
+ Mrs. Souhaila Aon\nGeorge & Georgette Fakhouri
+END:VEVENT
+END:VCALENDAR
