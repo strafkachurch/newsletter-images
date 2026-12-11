@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Saint Rafka Maronite Church//Newsletter//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1fhl238r2vj@saintrafka-newsletter
+DTSTAMP:20261211T182553Z
+DTSTART:20261219T180000
+DTEND:20261219T190000
+SUMMARY:Parish Christmas Recital
+DESCRIPTION:Our  parish Christmas recital will be Saturday\, December 19t
+ h at 6:00 PM. The evening will begin with hymns performed by our religio
+ us education students\, followed by performances by members of our choir
+ . Everyone is invited to attend.
+END:VEVENT
+END:VCALENDAR
