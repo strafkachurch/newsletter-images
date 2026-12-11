@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Saint Rafka Maronite Church//Newsletter//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2epbecqe84z@saintrafka-newsletter
+DTSTAMP:20261211T161751Z
+DTSTART:20261213T130000
+DTEND:20261213T140000
+SUMMARY:Breakfast with Santa
+LOCATION:Saint Rafka Church\, 32765 Lyndon Street\, Livonia\, MI 48154
+DESCRIPTION:Breakfast with Santa is this Sunday\, December 13th after 11:
+ 30 AM Divine Liturgy. A limited number of tickets will be available at t
+ he door on if you would still like to attend. Please see Rania Ayoub\, A
+ beer Ayoub or Diana Elkassouf to purchase your tickets. The cost is $20 
+ for adults and $10 for children under 12.
+END:VEVENT
+END:VCALENDAR
