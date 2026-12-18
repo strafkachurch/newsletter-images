@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Saint Rafka Maronite Church//Newsletter//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1950o712ig7@saintrafka-newsletter
+DTSTAMP:20261218T181517Z
+DTSTART:20261229T160000
+DTEND:20261229T170000
+SUMMARY:MYO Christmas Party
+DESCRIPTION:All youth ages 12-17 are invited to join the MYO on Tuesday\,
+  December 29th @ 4PM for their Christmas Party! Please BYOD (bring your 
+ own drink). Please RSVP by December 23rd.
+END:VEVENT
+END:VCALENDAR
