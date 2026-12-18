@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Saint Rafka Maronite Church//Newsletter//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1uoo6erg31h@saintrafka-newsletter
+DTSTAMP:20261218T181514Z
+DTSTART:20261218T190000
+DTEND:20261218T200000
+SUMMARY:St. Sharbel Movie
+DESCRIPTION:This Friday\, Dec. 18th & Saturday\, Dec. 19th at 7:00 PM we 
+ will be showing the new St. Sharbel movie here at St. Rafka Church. The 
+ movie about St. Sharbel's life is in Arabic and will have English subtit
+ les. No photos\, videos\, or recordings of any kind will be allowed duri
+ ng the movie screening. Tickets will be available at the door if you hav
+ e not already reserved your spot. Baby-sitting will be available on Satu
+ rday evening only.
+END:VEVENT
+END:VCALENDAR
