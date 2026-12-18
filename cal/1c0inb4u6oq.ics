@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Saint Rafka Maronite Church//Newsletter//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1c0inb4u6oq@saintrafka-newsletter
+DTSTAMP:20261218T181519Z
+DTSTART:20261226T180000
+DTEND:20261226T190000
+SUMMARY:jMYA Fellowship Night
+DESCRIPTION:On Sat.\, Dec. 26th @ 6PM\, all young adults ages 18-25 are i
+ nvited to join our jMYA for an evening of fun & fellowship! Come and enj
+ oy a bible study\, games and conversation.
+END:VEVENT
+END:VCALENDAR
