@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Saint Rafka Maronite Church//Newsletter//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1rf6goophp2@saintrafka-newsletter
+DTSTAMP:20261231T000146Z
+DTSTART:20270106T183000
+DTEND:20270106T193000
+SUMMARY:Feast of the Glorious Epiphany of Our Lord
+LOCATION:Saint Rafka Church\, 32765 Lyndon Street\, Livonia\, MI 48154
+DESCRIPTION:We will celebrate the feast of Epiphany on Wednesday\, Januar
+ y 6th at 6:30 PM. We will bless individual water bottles during Divine L
+ iturgy for you to take home. We will not be filling personal bottles\, s
+ o there is no need to bring a holy water bottle with you.
+END:VEVENT
+END:VCALENDAR
