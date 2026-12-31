@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Saint Rafka Maronite Church//Newsletter//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:72ep978181@saintrafka-newsletter
+DTSTAMP:20261231T173906Z
+DTSTART:20270109T121500
+DTEND:20270109T131500
+SUMMARY:Christmas Decoration Removal
+DESCRIPTION:On Saturday\, January 9th at 12:15 PM (after Religious Educat
+ ion Classes & Arabic School) we are in need of volunteers to take down t
+ he Christmas Decorations in the church. Everyone is invited to come and 
+ help.
+END:VEVENT
+END:VCALENDAR
