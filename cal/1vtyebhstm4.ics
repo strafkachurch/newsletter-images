@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Saint Rafka Maronite Church//Newsletter//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1vtyebhstm4@saintrafka-newsletter
+DTSTAMP:20261231T000145Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Coffee Hour
+DESCRIPTION:We thank Joe & Antoinette Semaan for sponsoring our coffee ho
+ ur this weekend.\nIf your family would like to sponsor our coffee hour f
+ or an upcoming weekend\, the cost is $150. Your family will be recognize
+ d that weekend for your support. Please contact the church office with t
+ he Sunday you would like to sponsor\, or you can sponsor online on our c
+ hurch website. When sponsoring online\, please enter the date you would 
+ like to sponsor our coffee hour in the text box.
+END:VEVENT
+END:VCALENDAR
